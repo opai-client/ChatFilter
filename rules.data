@@ -1,2 +1,2 @@
-(.+) \[(\d{2}:\d{2}:\d{2})\] banned (\d+) player\.
+^\[(.+?)\] \[(\d{2}:\d{2}:\d{2})\] banned (\d+) player\.$
 §7\[§bFuckBan§7\] \[(\d{2}:\d{2}:\d{2})\]§a Staff:(\d+)Player §7§cWatchdog:(\d+)Player§r
